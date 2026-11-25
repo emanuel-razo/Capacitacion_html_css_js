@@ -78,4 +78,67 @@ function onCambiarColorHex() {
     document.getElementById('div_color_hex_prueba').style.backgroundColor = "#" + colorAleatorioHexadecima;
 }
 
+/* inicio de explicacion de objetos */
+var arrayVacio = [];
+console.log(arrayVacio);//al imprimir un array el console.log dice que es un array
 
+console.log(arrayVacio.length);
+//*******Explicacion de guardar en variables o objetos */
+var nombrePersonal = "Miguel";
+var edadPersonal = 20;
+
+console.log ("Persona 1 nombre (nombrePersonal) : " + nombrePersonal);
+
+var persona1 = {
+    //nombreAtributo: valorAtributo
+    nombre: 'Miguel',
+    edad: 20
+}
+
+console.log (persona1); //Al imprimir un objeto el console.log dice que es object
+//console.log('Persona1 objeto (persona1):' + persona1);
+
+
+
+/* 
+//se pueden guardar datos por separado en variables separadas
+var nombrePersonal = 'miguel';
+var edadPersonal = 20;
+
+var nombrePersona2 = 'fulanito';
+var edadPersona2 = 65;
+
+var nombrePersona20 = 'fulanito20';
+var edadPersona20 = 24;
+
+console.log ("persona 1 nombre (nombrePersona1) : " + nombrePersona1);
+console.log ("persona 2 nombre (nombrePersona2) : " + nombrePersona2);
+
+//pero es mas optimo almacenar los datos en objetos y despues acceder a esa informacion
+var persona1 = {
+//nombreatributo/ valoratributo
+nombre:"miguel"
+edad: 20
+}
+
+var persona2 = {
+//nombreatributo/ valoratributo
+nombre:"fulanito"
+edad: 22
+}
+
+console.log ("persona 1 nombre (persona1.nombre) : " + persona1.nombre);
+console.log ("persona 2 nombre (persona2.persona1) : " + persona2.persona1);
+
+var coche1 = {
+color:"negro"
+totalllantas: 4
+}
+console.log ("coche 1 total llantas (coche1.totalllantas) : " + coche1.totalllantas);
+
+
+var universidad = {
+nombre: tal
+fechafundacion: jkjhjdfmgk
+}
+consoloe.log (universidad.nombre);*/
