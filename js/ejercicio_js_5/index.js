@@ -145,6 +145,9 @@ for (let posicion = 0; posicion < persona.coloresFavoritos.length; posicion++){
   console.log((posicion+1)+".-"+persona. coloresFavoritos[posicion]);
 }
 */
+
+
+
 console.log(
   "*******imprimir los datos de las personas usando una funcion******",
 );
