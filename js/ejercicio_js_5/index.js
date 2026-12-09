@@ -8,33 +8,33 @@ var nombrePersona2 = "fulanito";
 var edadPersona2 = 65;
 var generoPersona2 = "femenino";
 
-console.log('Persona 1 nombre (nombrePersona1) :' + nombrePersona1);
-console.log('Persona 2 nombre (nombrePersona2) :' + nombrePersona2);
+console.log("Persona 1 nombre (nombrePersona1) :" + nombrePersona1);
+console.log("Persona 2 nombre (nombrePersona2) :" + nombrePersona2);
 
-console.log('Persona 1 genero (generoPersona1) :' + generoPersona1);
-console.log('Persona 2 genero (generoPersona2) :' + generoPersona2);
+console.log("Persona 1 genero (generoPersona1) :" + generoPersona1);
+console.log("Persona 2 genero (generoPersona2) :" + generoPersona2);
 
-var persona1 ={
-    nombre: "fulanito",
-    edad: 69,
-    genero:'femenino',
-    coloresFavoritos: ['amarillo','azul','morado']
-}
+var persona1 = {
+  nombre: "fulanito",
+  edad: 69,
+  genero: "femenino",
+  coloresFavoritos: ["amarillo", "azul", "morado"],
+};
 
-var persona2 ={
-    nombre: "fulanito2",
-    edad: 12,
-    genero:'masculino',
-    coloresFavoritos: []
-}
+var persona2 = {
+  nombre: "fulanito2",
+  edad: 12,
+  genero: "masculino",
+  coloresFavoritos: [],
+};
 
-console.log('objeto persona1 (nombre): ' + persona1.nombre);
-console.log('objeto persona2 (nombre): ' + persona2.nombre);
+console.log("objeto persona1 (nombre): " + persona1.nombre);
+console.log("objeto persona2 (nombre): " + persona2.nombre);
 
-console.log('objeto persona1 (coloresFavoritos): ' + persona1.coloresFavoritos);
-console.log( persona1.coloresFavoritos);
-console.log('objeto persona2 (coloresFavoritos): ' + persona2.coloresFavoritos);
-console.log( persona2.coloresFavoritos);
+console.log("objeto persona1 (coloresFavoritos): " + persona1.coloresFavoritos);
+console.log(persona1.coloresFavoritos);
+console.log("objeto persona2 (coloresFavoritos): " + persona2.coloresFavoritos);
+console.log(persona2.coloresFavoritos);
 /*
 //Variable de tipo string
 var gatoNombre = 'Michi';
@@ -63,4 +63,94 @@ var cancionesEnglish = [
 ];
 
 console.log((cancionesEnglis[1]).genero);
+console.log((cancionesEnglis[0]).duracion);
+
+console.log(cancionesEnglis.lenght);//si se puede porq length es del array
+console.log(cancionesEnglis.duracion);//no duracion no es atrubito del array
 */
+console.log("*****Persona 1******");
+console.log("Nombre: " + persona1.nombre);
+console.log("Edad: " + persona1.edad);
+console.log("Genero: " + persona1.genero);
+console.log("Colores favoritos: ");
+//console.log(persona1.coloresFavoritos);
+
+if (persona1.coloresFavoritos.length > 0) {
+  for (let i = 0; i < persona1.coloresFavoritos.length; i++) {
+    let valorAccedido = persona1.coloresFavoritos[i];
+
+    console.log(i + 1 + ".- " + valorAccedido);
+  }
+} else {
+  console.log("No tiene colores favoritos");
+}
+
+console.log("*****persona 2*****");
+console.log("Nombre: " + persona2.nombre);
+console.log("Edad: " + persona2.edad);
+console.log("Genero: " + persona2.genero);
+console.log("Colores favoritos: ");
+//console.log(persona2.coloresFavoritos);
+
+if (persona2.coloresFavoritos.length > 0) {
+  for (let i = 0; i < persona2.coloresFavoritos.length; i++) {
+    let valorAccedido = persona2.coloresFavoritos[i];
+
+    console.log(i + 1 + ".- " + valorAccedido);
+  }
+} else {
+  console.log("No tiene colores favoritos");
+}
+
+function imprimirDatosPersona(persona, numero_persona) {
+  console.log("*****persona " + numero_persona + "*****");
+  console.log("Nombre: " + persona.nombre);
+  console.log("Edad: " + persona.edad);
+  console.log("Genero: " + persona.genero);
+  console.log("Colores favoritos: ");
+  //console.log(persona.coloresFavoritos);
+
+  /*esto se comento porque se mejoro y se delego a otro metodo la imprecion de colores
+  if (persona.coloresFavoritos.length > 0) {
+    for (let i = 0; i < persona.coloresFavoritos.length; i++) {
+      let valorAccedido = persona.coloresFavoritos[i];
+
+      console.log(i + 1 + ".- " + valorAccedido);
+    }
+  } else {
+    console.log("No tiene colores favoritos");
+  }*/
+
+  imprimirColoresFavoritos(persona.coloresFavoritos);
+}
+
+function imprimirColoresFavoritos(colores) {
+  if (colores.length > 0) {
+    for (let i = 0; i < colores.length; i++) {
+      let valorAccedido = colores[i];
+
+      console.log(i + 1 + ".- " + valorAccedido);
+    }
+  } else {
+    console.log("No tiene colores favoritos");
+  }
+}
+
+//Esta es otra forma de function
+/*if(persona.coloresFavoritos.length == 0){
+  console.log("esta persona no tiene colores favoritos");
+  return; //el return es una indicacion para decir que termine ese flujo o lo interrumpa
+}
+for (let posicion = 0; posicion < persona.coloresFavoritos.length; posicion++){
+  console.log((posicion+1)+".-"+persona. coloresFavoritos[posicion]);
+}
+*/
+
+
+
+console.log(
+  "*******imprimir los datos de las personas usando una funcion******",
+);
+
+imprimirDatosPersona(persona1, 1);
+imprimirDatosPersona(persona2, 2);
