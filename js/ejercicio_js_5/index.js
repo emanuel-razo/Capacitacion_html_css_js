@@ -145,12 +145,391 @@ for (let posicion = 0; posicion < persona.coloresFavoritos.length; posicion++){
   console.log((posicion+1)+".-"+persona. coloresFavoritos[posicion]);
 }
 */
-
-
-
 console.log(
   "*******imprimir los datos de las personas usando una funcion******",
 );
 
 imprimirDatosPersona(persona1, 1);
 imprimirDatosPersona(persona2, 2);
+
+//fin ejercicio de prueba
+
+console.log(
+  "**********un objeto tambien puede guardar una funcion, a eso se le llama metodo********",
+);
+
+/*
+function presentarse(){
+  return "Hola, me llamo" + this.nombre + "y tengo" + this.edad + "años";
+};
+
+//si la quiero usar pongo
+presentarse();
+*/
+
+//this es el objeto que llama a la funcion, Aqui this es personal.
+persona1.presentarse = function () {
+  return "Hola, me llamo " + this.nombre + " y tengo " + this.edad + " años";
+};
+
+console.log(persona1.presentarse());
+//console.log(persona2.presentarse());// si un objeto no tiene definido el metodo da un error
+
+/******
+ Ejemplo de actividad con objetos
+ sumar precio de articulos de super
+ */
+/*
+VARIABLES de un objeto de tipo articulo super
+nombre
+marca
+precio
+tamaño
+*/
+
+var papasFlamingHot = {
+  nombre: "PAPAS FLAMING HOT",
+  marca: "SABRITAS",
+  precio: 19.5,
+  tamaño: "200gr",
+};
+
+var refresco1 = {
+  nombre: "PEPSI",
+  marca: "PEPSI CO",
+  precio: 35.67,
+  tamaño: "600ml",
+};
+
+/*
+//ejemplo suma simple
+var numero1 = 898688;
+var numero2 = 6;
+
+var sumatorias= numero1 + numero2;
+*/
+
+//console.log (17.50 + 22.10);
+//ejemplo suma con los valores de atributo precio de cada objeto
+console.log(
+  "La suma de tus productos es igual a: ",
+  papasFlamingHot.precio + refresco1.precio,
+);
+
+//*********************************/
+
+var personas = [
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito1",
+    edad: 38,
+    genero: "femenino",
+  },
+  {
+    nombre: "fulanito2",
+    edad: 47,
+    genero: "masculino",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 89,
+    genero: "no definido",
+  },
+  {
+    nombre: "fulanito4",
+    edad: 67,
+    genero: "no definido",
+  },
+];
+
+console.log(personas.length);
+
